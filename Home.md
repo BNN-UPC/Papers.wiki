@@ -9,6 +9,8 @@
 
 * Albert Mestres, Eduard Alarcón, Yusheng Ji, Albert Cabellos-Aparicio; "[**Understanding the Modeling of Computer Network Delays using Neural Networks**](https://arxiv.org/pdf/1807.08652)," in [Proceedings of the 2018 Workshop on Big Data Analytics and Machine Learning for Data Communication Networks ACM](https://dl.acm.org/citation.cfm?id=3229613), August 2018
 
+* José Suárez-Varela, Pere Barlet-Ros; "[**Flow monitoring in Software-Defined Networks: Finding the accuracy/performance tradeoffs**](https://www.sciencedirect.com/science/article/pii/S1389128618300872)," [Computer Networks], vol. 135, pp 289-301, April 2018
+
 * Albert Mestres, Eduard Alarcón, Albert Cabellos, "**A machine learning-based approach for virtual network function modeling**", in [Wireless Communications and Networking Conference Workshops (WCNCW)](https://ieeexplore.ieee.org/abstract/document/8369019/), 2018 IEEE, April
 
 * Josep Carner, Albert Mestres, Eduard Alarcón, Albert Cabellos, "**Machine learning-based network modeling: An artificial neural network model vs a theoretical inspired model**", in [Ubiquitous and Future Networks (ICUFN)](https://ieeexplore.ieee.org/abstract/document/7993839/), 2017 Ninth International Conference on, July 2017
