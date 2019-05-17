@@ -4,7 +4,7 @@
 
 * Krzysztof Rusek, José Suárez-Varela, Albert Mestres, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**Unveiling the potential of Graph Neural Networks for network modeling and optimization in SDN**," in [https://arxiv.org/abs/1901.08113](https://arxiv.org/abs/1901.08113) and in [Proceedings of ACM Symposium on SDN Research (SOSR)](https://dl.acm.org/citation.cfm?id=3314357) , pp. 140-151, April 2019
 
-* José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Pere Barlet-Ros, Albert Cabellos-Aparicio; ["**Routing based on Deep Reinforcement Learning in Optical Transport Networks**,"] in [Proceedings of the Optical Fiber Communication Conference (OFC)](https://ieeexplore.ieee.org/document/8696290), San Diego, USA, March 2019
+* José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**Routing based on Deep Reinforcement Learning in Optical Transport Networks**," in [Proceedings of the Optical Fiber Communication Conference (OFC)](https://ieeexplore.ieee.org/document/8696290), San Diego, USA, March 2019
 
 * Albert Mestres, Eduard Alarcón, Yusheng Ji, Albert Cabellos-Aparicio; "[**Understanding the Modeling of Computer Network Delays using Neural Networks**](https://arxiv.org/pdf/1807.08652)," in [Proceedings of the ACM SIGCOMM Workshop on Big Data Analytics and Machine Learning for Data Communication Networks (Big-DAMA)](https://dl.acm.org/citation.cfm?id=3229613), August 2018
 
