@@ -6,13 +6,13 @@
 
 * José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Pere Barlet-Ros, Albert Cabellos-Aparicio; ["**Routing based on Deep Reinforcement Learning in Optical Transport Networks**,"] in [Proceedings of the Optical Fiber Communication Conference (OFC)](https://ieeexplore.ieee.org/document/8696290), San Diego, USA, March 2019
 
-* Albert Mestres, Eduard Alarcón, Yusheng Ji, Albert Cabellos-Aparicio; "[**Understanding the Modeling of Computer Network Delays using Neural Networks**](https://arxiv.org/pdf/1807.08652)," in [Proceedings of the 2018 Workshop on Big Data Analytics and Machine Learning for Data Communication Networks ACM](https://dl.acm.org/citation.cfm?id=3229613), August 2018
+* Albert Mestres, Eduard Alarcón, Yusheng Ji, Albert Cabellos-Aparicio; "[**Understanding the Modeling of Computer Network Delays using Neural Networks**](https://arxiv.org/pdf/1807.08652)," in [Proceedings of the ACM SIGCOMM Workshop on Big Data Analytics and Machine Learning for Data Communication Networks (Big-DAMA)](https://dl.acm.org/citation.cfm?id=3229613), August 2018
 
 * Careglio, D., Spadaro, S., Cabellos, A., Lazaro, J. A., Perelló, J., Barlet, P., ... & Paillissé, J. (2018, July). "**ALLIANCE Project: Architecting a knowledge-defined 5G-enabled network infrastructure**". In 2018 20th International Conference on Transparent Optical Networks (ICTON) (pp. 1-6). IEEE. July 2018
 
 * José Suárez-Varela, Pere Barlet-Ros, Albert Mestres, Albert Cabellos; "**QoE-aware network management based on Deep Reinforcement Learning**," in Network Traffic Measurement and Analysis Conference (TMA), Poster session, Viena, Austria, June 2018
 
-* José Suárez-Varela, Pere Barlet-Ros; "[**Flow monitoring in Software-Defined Networks: Finding the accuracy/performance tradeoffs**](https://www.sciencedirect.com/science/article/pii/S1389128618300872)," Computer Networks, vol. 135, pp 289-301, April 2018
+* José Suárez-Varela, Pere Barlet-Ros; "**Flow monitoring in Software-Defined Networks: Finding the accuracy/performance tradeoffs**," [Computer Networks](https://www.sciencedirect.com/science/article/pii/S1389128618300872), vol. 135, pp 289-301, April 2018
 
 * Albert Mestres, Eduard Alarcón, Albert Cabellos, "**A machine learning-based approach for virtual network function modeling**", in [Wireless Communications and Networking Conference Workshops (WCNCW)](https://ieeexplore.ieee.org/abstract/document/8369019/), April 2018
 
