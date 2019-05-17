@@ -8,6 +8,8 @@
 
 * Albert Mestres, Eduard Alarcón, Yusheng Ji, Albert Cabellos-Aparicio; "[**Understanding the Modeling of Computer Network Delays using Neural Networks**](https://arxiv.org/pdf/1807.08652)," in [Proceedings of the 2018 Workshop on Big Data Analytics and Machine Learning for Data Communication Networks ACM](https://dl.acm.org/citation.cfm?id=3229613), August 2018
 
+* Careglio, D., Spadaro, S., Cabellos, A., Lazaro, J. A., Perelló, J., Barlet, P., ... & Paillissé, J. (2018, July). "**ALLIANCE Project: Architecting a knowledge-defined 5G-enabled network infrastructure**". In 2018 20th International Conference on Transparent Optical Networks (ICTON) (pp. 1-6). IEEE. July 2018
+
 * José Suárez-Varela, Pere Barlet-Ros, Albert Mestres, Albert Cabellos; "**QoE-aware network management based on Deep Reinforcement Learning**," in Network Traffic Measurement and Analysis Conference (TMA), Poster session, Viena, Austria, June 2018
 
 * José Suárez-Varela, Pere Barlet-Ros; "[**Flow monitoring in Software-Defined Networks: Finding the accuracy/performance tradeoffs**](https://www.sciencedirect.com/science/article/pii/S1389128618300872)," Computer Networks, vol. 135, pp 289-301, April 2018
@@ -21,6 +23,8 @@
 * Albert Mestres, Alberto Rodriguez-Natal, Josep Carner, Pere Barlet-Ros, Eduard Alarcón, Marc Solé, Victor Muntés, David Meyer, Sharon Barkai, Mike J Hibbett, Giovani Estrada, Florin Coras, Vina Ermagan, Hugo Latapie, Chris Cassar, John Evans, Fabio Maino, Jean Walrand, Albert Cabellos; "[**Knowledge-Defined Networking**](http://arxiv.org/pdf/1606.06222)," in [http://arxiv.org/abs/1606.06222](http://arxiv.org/abs/1606.06222) and in [ACM SIGCOMM Computer Communication Review](https://ccronline.sigcomm.org/wp-content/uploads/2017/08/sigcomm-ccr-final92-full-letter.pdf), vol. 47, number 3, pp. 2-10, July 2017
 
 * Josep Carner, Albert Mestres, Eduard Alarcón, Albert Cabellos, "**Machine learning-based network modeling: An artificial neural network model vs a theoretical inspired model**", in [Ubiquitous and Future Networks (ICUFN)](https://ieeexplore.ieee.org/abstract/document/7993839/), 2017 Ninth International Conference on, July 2017
+
+* Rodriguez-Natal, A., Paillisse, J., Coras, F., Lopez-Bresco, A., Jakab, L., Portoles-Comeras, M., ... & Maino, F. (2017). "**Programmable overlays via OpenOverlayRouter**". IEEE Communications Magazine, 55(6), pp. 32-38, June 2017
 
 * José Suárez-Varela, Pere Barlet-Ros; "**A QoE-aware management system for Software-Defined Networks,**" in Network Traffic Measurement and Analysis Conference (TMA), Poster session, Dublin, Ireland, June 2017
 
