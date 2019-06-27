@@ -1,6 +1,6 @@
 # PAPERS
 
-* J. Suárez-Varela, S. Carol-Bosch, K. Rusek, P. Almasan, M. Arias, P. Barlet-Ros, A. Cabellos-Aparicio "**Challenging the generalization capabilities of Graph Neural Networks for network modeling**"
+* J. Suárez-Varela, S. Carol-Bosch, K. Rusek, P. Almasan, M. Arias, P. Barlet-Ros, A. Cabellos-Aparicio "**[[Challenging the generalization capabilities of Graph Neural Networks for network modeling ]]**"
 
 * José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**Feature Engineering for Deep Reinforcement Learning Based Routing,** in IEEE International Conference on Communications (ICC), May 2019
 
