@@ -3,7 +3,7 @@
 **J. Suárez-Varela, S. Carol-Bosch, K. Rusek, P. Almasan, M. Arias, P. Barlet-Ros, A. Cabellos-Aparicio.**
 Proceedings of the ACM SIGCOMM 2019 Conference Posters and Demos, pp. 114-115, Beijin, China, August 2019.
 
-Link to paper: [[**Here**]](https://dl.acm.org/citation.cfm?id=3342327).
+Link to paper: [[**Here**]](https://dl.acm.org/citation.cfm?id=3342327)
 
 #### Citation
 You can cite this paper as follows:
