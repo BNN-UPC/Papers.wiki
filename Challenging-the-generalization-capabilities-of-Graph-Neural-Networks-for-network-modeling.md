@@ -1,6 +1,22 @@
 ## Demo paper
 
 **J. Suárez-Varela, S. Carol-Bosch, K. Rusek, P. Almasan, M. Arias, P. Barlet-Ros, A. Cabellos-Aparicio.**
+Proceedings of the ACM SIGCOMM 2019 Conference Posters and Demos, pp. 114-115, Beijin, China, August 2019.
+
+Link to paper: [[**Here**]](https://dl.acm.org/citation.cfm?id=3342327).
+
+#### Citation
+You can cite this paper as follows:
+
+```
+@inproceedings{gnn-sigcomm,
+  title={Challenging the generalization capabilities of Graph Neural Networks for network modeling},
+  author={Su\'arez-Varela, Jos\'e and Carol-Bosch, Sergi and Rusek, Krzysztof and Almasan, Paul and Arias, Marta and Barlet-Ros, Pere and Cabellos-Aparicio, Albert},
+  booktitle={Proceedings of the ACM SIGCOMM 2019 Conference Posters and Demos},
+  pages={114-115},
+  year={2019}
+}
+```
 
 # Abstract
 
