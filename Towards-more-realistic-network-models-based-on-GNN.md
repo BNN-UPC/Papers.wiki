@@ -7,4 +7,4 @@ Recently, a Graph Neural Network (GNN) model called Route-Net was proposed as an
 
 The source code used in this paper are available at the following link:
 
-### [**[Code]**](https://github.com/knowledgedefinednetworking/network-modeling-GNN/gnn_forwarding_nodes)
+### [**[Code]**](https://github.com/knowledgedefinednetworking/network-modeling-GNN/routenet_with_forwarding_nodes)
