@@ -1,8 +1,8 @@
 # PAPERS
 
-* J. Suárez-Varela, A. Mestres, J. Yu, L. Kuang, H. Feng, A. Cabellos-Aparicio, P. Barlet-Ros "Routing in Optical Transport Networks with Deep Reinforcement Learning", [Journal of Optical Communications and Networking](https://doi.org/10.1364/JOCN.11.000547), vol. 11, pp 547-558, Sept 2019
+* José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Albert Cabellos-Aparicio, Pere Barlet-Ros "Routing in Optical Transport Networks with Deep Reinforcement Learning", [Journal of Optical Communications and Networking](https://doi.org/10.1364/JOCN.11.000547), vol. 11, pp 547-558, Sept 2019
 
-* J. Suárez-Varela, S. Carol-Bosch, K. Rusek, P. Almasan, M. Arias, P. Barlet-Ros, A. Cabellos-Aparicio "**[[Challenging the generalization capabilities of Graph Neural Networks for network modeling ]]**," in ACM SIGCOMM Posters and Demos, August 2019
+* José Suárez-Varela, Sergi Carol-Bosch, Krzysztof Rusek, Paul Almasan, Marta Arias, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[[Challenging the generalization capabilities of Graph Neural Networks for network modeling ]]**," in ACM SIGCOMM Posters and Demos, August 2019
 
 * José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**Feature Engineering for Deep Reinforcement Learning Based Routing**," in IEEE International Conference on Communications (ICC), May 2019
 
