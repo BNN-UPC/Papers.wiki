@@ -1,5 +1,7 @@
 # PAPERS
 
+* J. Suárez-Varela, A. Mestres, J. Yu, L. Kuang, H. Feng, A. Cabellos-Aparicio, P. Barlet-Ros "Routing in Optical Transport Networks with Deep Reinforcement Learning", [Journal of Optical Communications and Networking](https://doi.org/10.1364/JOCN.11.000547), vol. 11, pp 547-558, Sept 2019
+
 * J. Suárez-Varela, S. Carol-Bosch, K. Rusek, P. Almasan, M. Arias, P. Barlet-Ros, A. Cabellos-Aparicio "**[[Challenging the generalization capabilities of Graph Neural Networks for network modeling ]]**," in ACM SIGCOMM Posters and Demos, August 2019
 
 * José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**Feature Engineering for Deep Reinforcement Learning Based Routing**," in IEEE International Conference on Communications (ICC), May 2019
@@ -14,7 +16,7 @@
 
 * José Suárez-Varela, Pere Barlet-Ros, Albert Mestres, Albert Cabellos; "**QoE-aware network management based on Deep Reinforcement Learning**," in Network Traffic Measurement and Analysis Conference (TMA), Poster session, Viena, Austria, June 2018
 
-* José Suárez-Varela, Pere Barlet-Ros; "**Flow monitoring in Software-Defined Networks: Finding the accuracy/performance tradeoffs**," [Computer Networks](https://www.sciencedirect.com/science/article/pii/S1389128618300872), vol. 135, pp 289-301, April 2018
+* José Suárez-Varela, Pere Barlet-Ros; "**Flow monitoring in Software-Defined Networks: Finding the accuracy/performance tradeoffs**," [Computer Networks](https://doi.org/10.1016/j.comnet.2018.02.020), vol. 135, pp 289-301, April 2018
 
 * Albert Mestres, Eduard Alarcón, Albert Cabellos, "**A machine learning-based approach for virtual network function modeling**", in [Wireless Communications and Networking Conference Workshops (WCNCW)](https://ieeexplore.ieee.org/abstract/document/8369019/), April 2018
 
