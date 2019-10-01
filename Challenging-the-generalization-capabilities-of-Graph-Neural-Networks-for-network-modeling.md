@@ -25,3 +25,5 @@ Today, network operators still lack functional network models able to make accur
 The source code, the training/evaluation datasets and the delay model already trained used in this paper are available at the following link:
 
 ### [**[Code]**](https://github.com/knowledgedefinednetworking/demo-routenet)
+
+### [**[Datasets]**](https://github.com/knowledgedefinednetworking/NetworkModelingDatasets/tree/master/datasets_v0)
