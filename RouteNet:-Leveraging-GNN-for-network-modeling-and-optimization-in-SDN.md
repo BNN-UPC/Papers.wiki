@@ -11,7 +11,7 @@ topologies, routing schemes and traffic intensity. In our evaluation, we show th
 
 The source code and the datasets used in this paper are available at the following links:
 
-### [**[Code]**](https://github.com/knowledgedefinednetworking/net2vec/tree/master/routenet)
+### [**[Code]**](https://github.com/knowledgedefinednetworking/net2vec/tree/routenet-jsac19/routenet)
 
 ### [**[Datasets]**](https://github.com/knowledgedefinednetworking/NetworkModelingDatasets/tree/master/datasets_v1)
 
