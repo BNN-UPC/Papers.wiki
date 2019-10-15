@@ -14,7 +14,7 @@
 
 * Albert Mestres, Eduard Alarcón, Yusheng Ji, Albert Cabellos-Aparicio; "[**Understanding the Modeling of Computer Network Delays using Neural Networks**](https://github.com/knowledgedefinednetworking/Understanding-the-Modeling-of-Network-Delays-using-NN)," in Proceedings of the ACM SIGCOMM Workshop on Big Data Analytics and Machine Learning for Data Communication Networks (Big-DAMA), August 2018
 
-* Careglio, D., Spadaro, S., Cabellos, A., Lazaro, J. A., Perelló, J., Barlet, P., ... & Paillissé, J. (2018, July). "**ALLIANCE Project: Architecting a knowledge-defined 5G-enabled network infrastructure**". In 2018 20th International Conference on Transparent Optical Networks (ICTON) (pp. 1-6). IEEE. July 2018
+* Careglio, D., Spadaro, S., Cabellos, A., Lazaro, J. A., Perelló, J., Barlet, P., ... & Paillissé, J. (2018, July). "**ALLIANCE Project: Architecting a knowledge-defined 5G-enabled network infrastructure**". In 2018 20th International Conference on Transparent Optical Networks (ICTON) (pp. 1-6). IEEE. July 2018 [[proceedings](https://doi.org/10.1109/ICTON.2018.8473626)]
 
 * José Suárez-Varela, Pere Barlet-Ros, Albert Mestres, Albert Cabellos; "**QoE-aware network management based on Deep Reinforcement Learning**," in Network Traffic Measurement and Analysis Conference (TMA), Poster session, Viena, Austria, June 2018
 
@@ -30,7 +30,7 @@
 
 * Josep Carner, Albert Mestres, Eduard Alarcón, Albert Cabellos, "**Machine learning-based network modeling: An artificial neural network model vs a theoretical inspired model**", in Ubiquitous and Future Networks (ICUFN), 2017 Ninth International Conference on, July 2017 [[proceedings](https://doi.org/10.1109/ICUFN.2017.7993839)]
 
-* Rodriguez-Natal, A., Paillisse, J., Coras, F., Lopez-Bresco, A., Jakab, L., Portoles-Comeras, M., ... & Maino, F. (2017). "**Programmable overlays via OpenOverlayRouter**". IEEE Communications Magazine, 55(6), pp. 32-38, June 2017
+* Rodriguez-Natal, A., Paillisse, J., Coras, F., Lopez-Bresco, A., Jakab, L., Portoles-Comeras, M., ... & Maino, F. (2017). "**Programmable overlays via OpenOverlayRouter**". IEEE Communications Magazine, 55(6), pp. 32-38, June 2017 [[paper](https://doi.org/10.1109/MCOM.2017.1601056)]
 
 * José Suárez-Varela, Pere Barlet-Ros; "**A QoE-aware management system for Software-Defined Networks,**" in Network Traffic Measurement and Analysis Conference (TMA), Poster session, Dublin, Ireland, June 2017
 
