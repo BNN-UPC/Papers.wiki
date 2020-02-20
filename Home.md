@@ -1,8 +1,10 @@
 # PAPERS
 
-* Arnau Badia-Sampera, José Suárez-Varela, Paul Almasan, Krzysztof Rusek, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[Towards more realistic network models based on Graph Neural Networks](https://github.com/knowledgedefinednetworking/Papers/wiki/Towards-more-realistic-network-models-based-on-GNN)**", in ACM CoNEXT Student Workshop, Dec. 2019.
+* Paul Almasan, José Suárez-Varela, Arnau Badia-Sampera, Krzysztof Rusek, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[Deep Reinforcement Learning meets Graph Neural Networks: exploring a routing optimization use case](https://github.com/knowledgedefinednetworking/DRL-GNN)**", December 2019. [[ArXiv](https://arxiv.org/abs/1910.07421)]
 
-* José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Albert Cabellos-Aparicio, Pere Barlet-Ros "**Routing in Optical Transport Networks with Deep Reinforcement Learning**", Journal of Optical Communications and Networking, vol. 11, pp 547-558, Sept. 2019 [[proceedings](https://doi.org/10.1364/JOCN.11.000547)]
+* Arnau Badia-Sampera, José Suárez-Varela, Paul Almasan, Krzysztof Rusek, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[Towards more realistic network models based on Graph Neural Networks](https://github.com/knowledgedefinednetworking/Papers/wiki/Towards-more-realistic-network-models-based-on-GNN)**", in ACM CoNEXT Student Workshop, December 2019.
+
+* José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Albert Cabellos-Aparicio, Pere Barlet-Ros "**Routing in Optical Transport Networks with Deep Reinforcement Learning**", Journal of Optical Communications and Networking, vol. 11, pp 547-558, September 2019 [[proceedings](https://doi.org/10.1364/JOCN.11.000547)]
 
 * José Suárez-Varela, Sergi Carol-Bosch, Krzysztof Rusek, Paul Almasan, Marta Arias, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[[Challenging the generalization capabilities of Graph Neural Networks for network modeling ]]**," in ACM SIGCOMM Posters and Demos, August 2019
 
