@@ -1,5 +1,7 @@
 # PAPERS
 
+* Krzysztof Rusek, José Suárez-Varela, Paul Almasan, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[RouteNet: Leveraging Graph Neural Networks for network modeling and optimization in SDN](https://github.com/knowledgedefinednetworking/Papers/wiki/RouteNet:-Leveraging-GNN-for-network-modeling-and-optimization-in-SDN)**", IEEE Journal on Selected Areas in Communications (JSAC), June 2020. [[ArXiv](https://arxiv.org/abs/1910.01508)] [[DOI](https://doi.org/10.1109/JSAC.2020.3000405)] 
+
 * Paul Almasan, José Suárez-Varela, Arnau Badia-Sampera, Krzysztof Rusek, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[Deep Reinforcement Learning meets Graph Neural Networks: exploring a routing optimization use case](https://github.com/knowledgedefinednetworking/DRL-GNN)**", February 2020. [[ArXiv](https://arxiv.org/abs/1910.07421)]
 
 * Arnau Badia-Sampera, José Suárez-Varela, Paul Almasan, Krzysztof Rusek, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[Towards more realistic network models based on Graph Neural Networks](https://github.com/knowledgedefinednetworking/Papers/wiki/Towards-more-realistic-network-models-based-on-GNN)**", in ACM CoNEXT Student Workshop, December 2019.
