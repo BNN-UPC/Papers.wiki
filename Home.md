@@ -1,14 +1,18 @@
 # PAPERS
 
-* Krzysztof Rusek, José Suárez-Varela, Paul Almasan, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[RouteNet: Leveraging Graph Neural Networks for network modeling and optimization in SDN](https://github.com/knowledgedefinednetworking/Papers/wiki/RouteNet:-Leveraging-GNN-for-network-modeling-and-optimization-in-SDN)**", IEEE Journal on Selected Areas in Communications (JSAC), June 2020. [[ArXiv](https://arxiv.org/abs/1910.01508)] [[DOI](https://doi.org/10.1109/JSAC.2020.3000405)] 
+* David Pujol-Perich, José Suárez-Varela, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio and Pere Barlet-Ros; "NetXplain: Real-time explainability of Graph Neural Networks applied to Computer Networks", Workshop on Graph Neural Networks and Systems (GNNSys), April 2021. [[Paper](https://gnnsys.github.io/papers/GNNSys21_paper_7.pdf)]
+
+* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol-Galmés, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio and Pere Barlet-Ros; "IGNNITION: A framework for fast prototyping of Graph Neural Networks", Workshop on Graph Neural Networks and Systems (GNNSys), April 2021. [[Paper](https://gnnsys.github.io/papers/GNNSys21_paper_4.pdf)] 
+
+* Krzysztof Rusek, José Suárez-Varela, Paul Almasan, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**[RouteNet: Leveraging Graph Neural Networks for network modeling and optimization in SDN](https://github.com/knowledgedefinednetworking/Papers/wiki/RouteNet:-Leveraging-GNN-for-network-modeling-and-optimization-in-SDN)**", IEEE Journal on Selected Areas in Communications (JSAC), June 2020. [[ArXiv](https://arxiv.org/abs/1910.01508)] [[DOI](https://doi.org/10.1109/JSAC.2020.3000405)] 
 
 * Paul Almasan, José Suárez-Varela, Arnau Badia-Sampera, Krzysztof Rusek, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[Deep Reinforcement Learning meets Graph Neural Networks: exploring a routing optimization use case](https://github.com/knowledgedefinednetworking/DRL-GNN)**", February 2020. [[ArXiv](https://arxiv.org/abs/1910.07421)]
 
-* Arnau Badia-Sampera, José Suárez-Varela, Paul Almasan, Krzysztof Rusek, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[Towards more realistic network models based on Graph Neural Networks](https://github.com/knowledgedefinednetworking/Papers/wiki/Towards-more-realistic-network-models-based-on-GNN)**", in ACM CoNEXT Student Workshop, December 2019.
+* Arnau Badia-Sampera, José Suárez-Varela, Paul Almasan, Krzysztof Rusek, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**[Towards more realistic network models based on Graph Neural Networks](https://github.com/knowledgedefinednetworking/Papers/wiki/Towards-more-realistic-network-models-based-on-GNN)**", in ACM CoNEXT Student Workshop, December 2019.
 
-* José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Albert Cabellos-Aparicio, Pere Barlet-Ros "**Routing in Optical Transport Networks with Deep Reinforcement Learning**", Journal of Optical Communications and Networking, vol. 11, pp 547-558, September 2019 [[proceedings](https://doi.org/10.1364/JOCN.11.000547)]
+* José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Albert Cabellos-Aparicio, Pere Barlet-Ros; "**Routing in Optical Transport Networks with Deep Reinforcement Learning**", Journal of Optical Communications and Networking, vol. 11, pp 547-558, September 2019 [[proceedings](https://doi.org/10.1364/JOCN.11.000547)]
 
-* José Suárez-Varela, Sergi Carol-Bosch, Krzysztof Rusek, Paul Almasan, Marta Arias, Pere Barlet-Ros, Albert Cabellos-Aparicio "**[[Challenging the generalization capabilities of Graph Neural Networks for network modeling ]]**," in ACM SIGCOMM Posters and Demos, August 2019
+* José Suárez-Varela, Sergi Carol-Bosch, Krzysztof Rusek, Paul Almasan, Marta Arias, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**[[Challenging the generalization capabilities of Graph Neural Networks for network modeling ]]**," in ACM SIGCOMM Posters and Demos, August 2019
 
 * José Suárez-Varela, Albert Mestres, Junlin Yu, Li Kuang, Haoyu Feng, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**Feature Engineering for Deep Reinforcement Learning Based Routing**," in IEEE International Conference on Communications (ICC), May 2019 [[proceedings](https://doi.org/10.1109/ICC.2019.8761276)]
 
