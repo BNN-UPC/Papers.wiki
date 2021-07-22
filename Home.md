@@ -1,10 +1,10 @@
 # PAPERS
 
-* Sergi Abadal, Akshay Jain, Robert Guirado, Jorge López-Alonso, and Eduard Alarcón; "Computing Graph Neural Networks: A Survey from Algorithms to Accelerators", ACM Computing Surveys, July 2021. [[Paper](https://arxiv.org/pdf/2010.00130.pdf)]
+* Sergi Abadal, Akshay Jain, Robert Guirado, Jorge López-Alonso, and Eduard Alarcón; "**Computing Graph Neural Networks: A Survey from Algorithms to Accelerators**", ACM Computing Surveys, July 2021. [[Paper](https://arxiv.org/pdf/2010.00130.pdf)]
 
-* David Pujol-Perich, José Suárez-Varela, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio and Pere Barlet-Ros; "NetXplain: Real-time explainability of Graph Neural Networks applied to Computer Networks", Workshop on Graph Neural Networks and Systems (GNNSys), April 2021. [[Paper](https://gnnsys.github.io/papers/GNNSys21_paper_7.pdf)]
+* David Pujol-Perich, José Suárez-Varela, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio and Pere Barlet-Ros; "**NetXplain: Real-time explainability of Graph Neural Networks applied to Computer Networks**", Workshop on Graph Neural Networks and Systems (GNNSys), April 2021. [[Paper](https://gnnsys.github.io/papers/GNNSys21_paper_7.pdf)]
 
-* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol-Galmés, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio and Pere Barlet-Ros; "IGNNITION: A framework for fast prototyping of Graph Neural Networks", Workshop on Graph Neural Networks and Systems (GNNSys), April 2021. [[Paper](https://gnnsys.github.io/papers/GNNSys21_paper_4.pdf)] 
+* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol-Galmés, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio and Pere Barlet-Ros; "**IGNNITION: A framework for fast prototyping of Graph Neural Networks**", Workshop on Graph Neural Networks and Systems (GNNSys), April 2021. [[Paper](https://gnnsys.github.io/papers/GNNSys21_paper_4.pdf)] 
 
 * Krzysztof Rusek, José Suárez-Varela, Paul Almasan, Pere Barlet-Ros, Albert Cabellos-Aparicio; "**[RouteNet: Leveraging Graph Neural Networks for network modeling and optimization in SDN](https://github.com/knowledgedefinednetworking/Papers/wiki/RouteNet:-Leveraging-GNN-for-network-modeling-and-optimization-in-SDN)**", IEEE Journal on Selected Areas in Communications (JSAC), June 2020. [[ArXiv](https://arxiv.org/abs/1910.01508)] [[DOI](https://doi.org/10.1109/JSAC.2020.3000405)] 
 
