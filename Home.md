@@ -1,5 +1,12 @@
 # PAPERS
 
+* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol-Galmés, Bo Wu, Shihan Xiao, Xiangle Cheng, Albert Cabellos-Aparicio, and Pere Barlet-Ros; "**IGNNITION: fast prototyping of graph neural networks for communication networks**", ACM SIGCOMM Posters and Demos, Aug. 2021. [[Paper](https://dl.acm.org/doi/pdf/10.1145/3472716.3472853)] [[Video](https://youtu.be/H86JfOsMdss)] [[iGNNition](https://ignnition.net/)]
+
+
+* José Suárez-Varela, et al.; "**The Graph Neural Networking Challenge: A Worldwide Competition for Education in AI/ML for Networks**", ACM SIGCOMM Computer Communication Review, July 2021. [[ArXiv](https://arxiv.org/pdf/2107.12433.pdf)] [[DOI](https://doi.org/10.1145/3477482.3477485)]
+
+* Paul Almasan, José Suárez-Varela, Bo Wu, Shihan Xiao, Pere Barlet-Ros, and Albert Cabellos-Aparicio; "**Towards Real-Time Routing Optimization with Deep Reinforcement Learning: Open Challenges**", IEEE HPSR Semantic Addressing and Routing for Future Networks Workshop, June 2021. [[ArXiv](https://arxiv.org/pdf/2106.09754.pdf)]
+
 * Sergi Abadal, Akshay Jain, Robert Guirado, Jorge López-Alonso, and Eduard Alarcón; "**Computing Graph Neural Networks: A Survey from Algorithms to Accelerators**", ACM Computing Surveys, July 2021. [[Paper](https://arxiv.org/pdf/2010.00130.pdf)]
 
 * David Pujol-Perich, José Suárez-Varela, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio and Pere Barlet-Ros; "**NetXplain: Real-time explainability of Graph Neural Networks applied to Computer Networks**", Workshop on Graph Neural Networks and Systems (GNNSys), April 2021. [[Paper](https://gnnsys.github.io/papers/GNNSys21_paper_7.pdf)]
