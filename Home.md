@@ -1,6 +1,6 @@
 # PAPERS
 
-* Guillermo Bernárdez, José Suárez-Varela, Albert López, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**Is Machine Learning Ready for Traffic Engineering Optimization?**", IEEE ICNP, Nov. 2021. [[ArXiv]()]
+* Guillermo Bernárdez, José Suárez-Varela, Albert López, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[Is Machine Learning Ready for Traffic Engineering Optimization?](https://github.com/BNN-UPC/Papers/wiki/MARL-GNN-TE)**", IEEE International Conference on Network Protocols (ICNP), Nov. 2021. [[ArXiv]()]
 
 
 * David Pujol-Perich, José Suárez-Varela, Miquel Ferriol-Galmés, Bo Wu, Shihan Xiao, Xiangle Cheng, Albert Cabellos-Aparicio, and Pere Barlet-Ros; "**IGNNITION: fast prototyping of graph neural networks for communication networks**", ACM SIGCOMM Posters and Demos, Aug. 2021. [[Paper](https://dl.acm.org/doi/pdf/10.1145/3472716.3472853)] [[Video](https://youtu.be/H86JfOsMdss)] [[iGNNition](https://ignnition.net/)]
