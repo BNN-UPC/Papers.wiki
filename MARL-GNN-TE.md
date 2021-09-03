@@ -4,7 +4,7 @@
 
 **IEEE International Conference on Network Protocols (ICNP), 2021**
 
-<!-- Links to paper: [[ArXiv](link)] [[DOI](link)] -->
+Links to paper: [[ArXiv]()]
 
 
 # Abstract
