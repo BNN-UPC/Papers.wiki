@@ -4,7 +4,7 @@
 
 **IEEE International Conference on Network Protocols (ICNP), 2021**
 
-Links to paper: [[ArXiv]()]
+Links to paper: [[ArXiv](https://arxiv.org/abs/2109.01445)]
 
 
 # Abstract
@@ -18,4 +18,4 @@ The source code and the datasets used in this paper are available at the followi
 
 ### [**[Code]**](https://github.com/BNN-UPC/MARL-GNN-TE)
 
-### [**[Datasets]**]()
+### [**[Datasets]**](https://bnn.upc.edu/download/marl-gnn-te_datasets/)
