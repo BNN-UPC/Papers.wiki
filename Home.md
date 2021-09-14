@@ -1,5 +1,7 @@
 # PAPERS
 
+* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio, Pere Barlet-Ros; “IGNNITION: Bridging the Gap Between Graph Neural Networks and Networking Systems”, IEEE Network Magazine, Nov. 2021.
+
 * Guillermo Bernárdez, José Suárez-Varela, Albert López, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[Is Machine Learning Ready for Traffic Engineering Optimization?](https://github.com/BNN-UPC/Papers/wiki/MARL-GNN-TE)**", IEEE International Conference on Network Protocols (ICNP), Nov. 2021. [[ArXiv](https://arxiv.org/abs/2109.01445)]
 
 
