@@ -1,12 +1,12 @@
 # PAPERS
 
-* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio, Pere Barlet-Ros; “IGNNITION: Bridging the Gap Between Graph Neural Networks and Networking Systems”, IEEE Network Magazine, Nov. 2021.
+* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**IGNNITION: Bridging the Gap Between Graph Neural Networks and Networking Systems**”, IEEE Network Magazine, Nov. 2021. [[ArXiv](http://arxiv.org/abs/2109.06715)]
 
 * Guillermo Bernárdez, José Suárez-Varela, Albert López, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[Is Machine Learning Ready for Traffic Engineering Optimization?](https://github.com/BNN-UPC/Papers/wiki/MARL-GNN-TE)**", IEEE International Conference on Network Protocols (ICNP), Nov. 2021. [[ArXiv](https://arxiv.org/abs/2109.01445)]
 
-
 * David Pujol-Perich, José Suárez-Varela, Miquel Ferriol-Galmés, Bo Wu, Shihan Xiao, Xiangle Cheng, Albert Cabellos-Aparicio, and Pere Barlet-Ros; "**IGNNITION: fast prototyping of graph neural networks for communication networks**", ACM SIGCOMM Posters and Demos, Aug. 2021. [[Paper](https://dl.acm.org/doi/pdf/10.1145/3472716.3472853)] [[Video](https://youtu.be/H86JfOsMdss)] [[iGNNition](https://ignnition.net/)]
 
+* David Pujol-Perich, José Suárez-Varela, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio, Pere Barlet-Ros; "**NetXplain: Real-time explainability of Graph Neural Networks applied to networking**", ITU Journal on Future and Evolving Technologies (J-FET), Vol 2, No. 4, Aug. 2021. [[Paper](https://www.itu.int/dms_pub/itu-s/opb/jnl/S-JNL-VOL2.ISSUE4-2021-A05-PDF-E.pdf)]
 
 * José Suárez-Varela, et al.; "**The Graph Neural Networking Challenge: A Worldwide Competition for Education in AI/ML for Networks**", ACM SIGCOMM Computer Communication Review, July 2021. [[ArXiv](https://arxiv.org/pdf/2107.12433.pdf)] [[DOI](https://doi.org/10.1145/3477482.3477485)]
 
