@@ -1,4 +1,4 @@
-# ErlangNet
+# RouteNet-Erlang
 
 **authors.**
 
