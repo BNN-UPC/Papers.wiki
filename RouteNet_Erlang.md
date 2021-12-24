@@ -11,4 +11,4 @@ The source code and the datasets used in this paper are available at the followi
 
 ### [**[Code]**](https://github.com/BNN-UPC/RouteNet-Erlang)
 
-### [**[Datasets]**](link)
+### [**[Datasets]**](https://github.com/BNN-UPC/NetworkModelingDatasets)
