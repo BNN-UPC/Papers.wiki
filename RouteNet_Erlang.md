@@ -9,6 +9,6 @@ We benchmark ErlangNet against a state-of-the-art QT model, and our results show
 
 The source code and the datasets used in this paper are available at the following links:
 
-### [**[Code]**](https://github.com/BNN-UPC/)
+### [**[Code]**](https://github.com/BNN-UPC/RouteNet-Erlang)
 
 ### [**[Datasets]**](link)
