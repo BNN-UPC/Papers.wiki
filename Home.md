@@ -1,5 +1,7 @@
 # PAPERS
 
+* Paul Almasan, Miquel Ferriol-Galmés, Jordi Paillisse, José Suárez-Varela, Diego Perino, Diego López, Antonio Agustin Pastor Perales, Paul Harvey, Laurent Ciavaglia, Leon Wong, Vishnu Ram, Shihan Xiao, Xiang Shi, Xiangle Cheng, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Digital Twin Network: Opportunities and Challenges**”, January. 2022. [[ArXiv](https://arxiv.org/abs/2201.01144)]
+
 * David Pujol-Perich, José Suárez-Varela, Miquel Ferriol, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**IGNNITION: Bridging the Gap Between Graph Neural Networks and Networking Systems**”, IEEE Network Magazine, Nov. 2021. [[ArXiv](http://arxiv.org/abs/2109.06715)]
 
 * Guillermo Bernárdez, José Suárez-Varela, Albert López, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[Is Machine Learning Ready for Traffic Engineering Optimization?](https://github.com/BNN-UPC/Papers/wiki/MARL-GNN-TE)**", IEEE International Conference on Network Protocols (ICNP), Nov. 2021. [[ArXiv](https://arxiv.org/abs/2109.01445)]
