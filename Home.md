@@ -1,5 +1,7 @@
 # PAPERS
 
+* Carlos Güemes-Palau, Paul Almasan, Shihan Xiao, Xiangle Cheng, Xiang Shi, Pere Barlet-Ros, Albert Cabellos-Aparicio; “**Accelerating Deep Reinforcement Learning for Digital Twin Network Optimization with Evolutionary Strategies**”, Feb. 2022. [[ArXiv](https://arxiv.org/abs/2202.00360)]
+
 * Paul Almasan, Miquel Ferriol-Galmés, Jordi Paillisse, José Suárez-Varela, Diego Perino, Diego López, Antonio Agustin Pastor Perales, Paul Harvey, Laurent Ciavaglia, Leon Wong, Vishnu Ram, Shihan Xiao, Xiang Shi, Xiangle Cheng, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Digital Twin Network: Opportunities and Challenges**”, Jan. 2022. [[ArXiv](https://arxiv.org/abs/2201.01144)]
 
 * José Suárez-Varela, Paul Almasan, Miquel Ferriol-Galmés, Krzysztof Rusek, Fabien Geyer, Xiangle Cheng, Xiang Shi, Shihan Xiao, Franco Scarselli, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities**”, Dec. 2021. [[ArXiv](https://arxiv.org/abs/2112.14792)]
