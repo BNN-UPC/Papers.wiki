@@ -1,16 +1,16 @@
 # PAPERS
 
-* Carlos Güemes-Palau, Paul Almasan, Shihan Xiao, Xiangle Cheng, Xiang Shi, Pere Barlet-Ros, Albert Cabellos-Aparicio; “**Accelerating Deep Reinforcement Learning for Digital Twin Network Optimization with Evolutionary Strategies**”, Feb. 2022. [[ArXiv](https://arxiv.org/abs/2202.00360)]
+* José Suárez-Varela, Paul Almasan, Miquel Ferriol-Galmés, Krzysztof Rusek, Fabien Geyer, Xiangle Cheng, Xiang Shi, Shihan Xiao, Franco Scarselli, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities**”, IEEE Network, Jul. 2022. [[ArXiv](https://arxiv.org/abs/2112.14792)]
 
-* Paul Almasan, Miquel Ferriol-Galmés, Jordi Paillisse, José Suárez-Varela, Diego Perino, Diego López, Antonio Agustin Pastor Perales, Paul Harvey, Laurent Ciavaglia, Leon Wong, Vishnu Ram, Shihan Xiao, Xiang Shi, Xiangle Cheng, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Digital Twin Network: Opportunities and Challenges**”, Jan. 2022. [[ArXiv](https://arxiv.org/abs/2201.01144)]
+* Paul Almasan, Miquel Ferriol-Galmés, Jordi Paillisse, José Suárez-Varela, Diego Perino, Diego López, Antonio Agustin Pastor Perales, Paul Harvey, Laurent Ciavaglia, Leon Wong, Vishnu Ram, Shihan Xiao, Xiang Shi, Xiangle Cheng, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Network Digital Twin: Context, Enabling Technologies and Opportunities**”, IEEE Communications Magazine, May. 2022. [[DOI](https://doi.org/10.1109/MCOM.001.2200012)] [[ArXiv](https://arxiv.org/abs/2201.01144)]
 
-* José Suárez-Varela, Paul Almasan, Miquel Ferriol-Galmés, Krzysztof Rusek, Fabien Geyer, Xiangle Cheng, Xiang Shi, Shihan Xiao, Franco Scarselli, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities**”, Dec. 2021. [[ArXiv](https://arxiv.org/abs/2112.14792)]
+* Carlos Güemes-Palau, Paul Almasan, Shihan Xiao, Xiangle Cheng, Xiang Shi, Pere Barlet-Ros, Albert Cabellos-Aparicio; “**Accelerating Deep Reinforcement Learning for Digital Twin Network Optimization with Evolutionary Strategies**”, IEEE NOMS, Feb. 2022. [[ArXiv](https://arxiv.org/abs/2202.00360)]
 
-* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**IGNNITION: Bridging the Gap Between Graph Neural Networks and Networking Systems**”, IEEE Network Magazine, Nov. 2021. [[ArXiv](http://arxiv.org/abs/2109.06715)]
+* David Pujol-Perich, José Suárez-Varela, Miquel Ferriol, Shihan Xiao, Bo Wu, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**IGNNITION: Bridging the Gap Between Graph Neural Networks and Networking Systems**”, IEEE Network, Nov. 2021. [[ArXiv](http://arxiv.org/abs/2109.06715)]
 
 * Guillermo Bernárdez, José Suárez-Varela, Albert López, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[Is Machine Learning Ready for Traffic Engineering Optimization?](https://github.com/BNN-UPC/Papers/wiki/MARL-GNN-TE)**", IEEE International Conference on Network Protocols (ICNP), Nov. 2021. [[ArXiv](https://arxiv.org/abs/2109.01445)]
 
-* Paul Almasan, Shihan Xiao, Xiangle Cheng, Xiang Shi, Pere Barlet-Ros, Albert Cabellos-Aparicio; “**ENERO: Efficient Real-Time Routing Optimization**”, Sep. 2021. [[ArXiv](https://arxiv.org/abs/2109.10883)]
+* Paul Almasan, Shihan Xiao, Xiangle Cheng, Xiang Shi, Pere Barlet-Ros, Albert Cabellos-Aparicio; “**ENERO: Efficient Real-Time Routing Optimization**”, Computer Networks, Sep. 2021. [[DOI](https://doi.org/10.1016/j.comnet.2022.109166)] [[ArXiv](https://arxiv.org/abs/2109.10883)]
 
 * David Pujol-Perich, José Suárez-Varela, Miquel Ferriol-Galmés, Bo Wu, Shihan Xiao, Xiangle Cheng, Albert Cabellos-Aparicio, and Pere Barlet-Ros; "**IGNNITION: fast prototyping of graph neural networks for communication networks**", ACM SIGCOMM Posters and Demos, Aug. 2021. [[Paper](https://dl.acm.org/doi/pdf/10.1145/3472716.3472853)] [[Video](https://youtu.be/H86JfOsMdss)] [[iGNNition](https://ignnition.net/)]
 
