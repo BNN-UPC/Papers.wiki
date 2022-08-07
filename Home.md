@@ -1,6 +1,6 @@
 # PAPERS
 
-* José Suárez-Varela, Paul Almasan, Miquel Ferriol-Galmés, Krzysztof Rusek, Fabien Geyer, Xiangle Cheng, Xiang Shi, Shihan Xiao, Franco Scarselli, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities**”, IEEE Network, Jul. 2022. [[ArXiv](https://arxiv.org/abs/2112.14792)]
+* José Suárez-Varela, Paul Almasan, Miquel Ferriol-Galmés, Krzysztof Rusek, Fabien Geyer, Xiangle Cheng, Xiang Shi, Shihan Xiao, Franco Scarselli, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities**”, IEEE Network, Jul. 2022. [[DOI](https://doi.org/10.1109/MNET.123.2100773)][[ArXiv](https://arxiv.org/abs/2112.14792)]
 
 * Paul Almasan, Miquel Ferriol-Galmés, Jordi Paillisse, José Suárez-Varela, Diego Perino, Diego López, Antonio Agustin Pastor Perales, Paul Harvey, Laurent Ciavaglia, Leon Wong, Vishnu Ram, Shihan Xiao, Xiang Shi, Xiangle Cheng, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Network Digital Twin: Context, Enabling Technologies and Opportunities**”, IEEE Communications Magazine, May. 2022. [[DOI](https://doi.org/10.1109/MCOM.001.2200012)] [[ArXiv](https://arxiv.org/abs/2201.01144)]
 
