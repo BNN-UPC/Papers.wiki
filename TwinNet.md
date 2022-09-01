@@ -7,4 +7,4 @@ Network modeling is a critical component of Quality of Service (QoS) optimizatio
 ### Reproducibility
 The code and all the datasets used for this paper can be found at:
 ## [Code](https://github.com/MiquelFerriol/TwinNet)
-## [Datasets](https://bnn.upc.edu/)
+## [Datasets](https://github.com/BNN-UPC/NetworkModelingDatasets/tree/master/datasets_v4)
