@@ -1,8 +1,6 @@
 # RouteNet-Erlang
 
-**Miquel Ferriol-Galmés, Krzysztof Rusek, José Suárez-Varela, Shihan Xiao, Xiang Shi, Xiangle Cheng, Bo Wu, Pere Barlet-Ros, Albert Cabellos-Aparicio**
-
-Link to paper: [[ArXiv](https://arxiv.org/abs/2202.13956)]
+**Miquel Ferriol-Galm ́es, Jordi Paillisse, Jos ́e Su ́arez-Varela, Krzysztof Rusek, Shihan Xiao, Xiang Shi, Xiangle Cheng, Pere Barlet-Ros, and Albert Cabellos-Aparicio**
 
 
 # Abstract
@@ -11,6 +9,6 @@ We benchmark ErlangNet against a state-of-the-art QT model, and our results show
 
 The source code and the datasets used in this paper are available at the following links:
 
-### [**[Code]**](https://github.com/BNN-UPC/RouteNet-Erlang)
+### [**[Code]**](https://github.com/BNN-UPC/RouteNet-Fermi)
 
 ### [**[Datasets]**](https://github.com/BNN-UPC/NetworkModelingDatasets)
