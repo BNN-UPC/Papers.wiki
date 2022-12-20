@@ -1,6 +1,6 @@
 # RouteNet-Erlang
 
-**Miquel Ferriol-Galm ́es, Jordi Paillisse, Jos ́e Su ́arez-Varela, Krzysztof Rusek, Shihan Xiao, Xiang Shi, Xiangle Cheng, Pere Barlet-Ros, and Albert Cabellos-Aparicio**
+**Miquel Ferriol-Galmés, Jordi Paillisse, José Suárez-Varela, Krzysztof Rusek, Shihan Xiao, Xiang Shi, Xiangle Cheng, Pere Barlet-Ros, and Albert Cabellos-Aparicio**
 
 
 # Abstract
