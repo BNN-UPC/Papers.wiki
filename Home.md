@@ -1,4 +1,5 @@
 # PAPERS
+* Miquel Ferriol-Galmés, Krzysztof  Rusek, José Suárez-Varela, Shihan Xiao, Xiang  Shi, Xiangle Cheng, Bo Wu, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[RouteNet-Erlang: A Graph Neural Network for Network Performance Evaluation](https://github.com/BNN-UPC/Papers/wiki/RouteNet_Erlang)**", IEEE INFOCOM 2022-IEEE Conference on Computer Communications, May 2022. [[DOI](https://doi.org/10.1109/INFOCOM48880.2022.9796944)] [[ArXiv](https://arxiv.org/abs/2202.13956)]
 
 * José Suárez-Varela, Paul Almasan, Miquel Ferriol-Galmés, Krzysztof Rusek, Fabien Geyer, Xiangle Cheng, Xiang Shi, Shihan Xiao, Franco Scarselli, Albert Cabellos-Aparicio, Pere Barlet-Ros; “**Graph Neural Networks for Communication Networks: Context, Use Cases and Opportunities**”, IEEE Network, Jul. 2022. [[DOI](https://doi.org/10.1109/MNET.123.2100773)][[ArXiv](https://arxiv.org/abs/2112.14792)]
 
