@@ -1,5 +1,7 @@
 # PAPERS 
 
+* Miquel Ferriol-Galmés, José Suárez-Varela, Jordi Paillissé, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[**RouteNet-Fermi: Network Modeling With Graph Neural Networks](https://github.com/BNN-UPC/RouteNet-Fermi)**", IEEE/ACM Transactions on Networking, May 2023. [[DOI](https://doi.org/10.1109/TNET.2023.3269983)][[ArXiv](https://arxiv.org/abs/2212.12070)]
+
 * Hamid Latif, Jordi Paillissé, Jinze Yang, Albert Cabellos-Aparicio, and Pere Barlet-Ros; "**Unveiling the Potential of Graph Neural Networks for BGP Anomaly Detection**", Networking Workshop (GNNet '22), December 2022. [[DOI](https://doi.org/10.1145/3565473.3569188)]
 
 * Miquel Ferriol-Galmés, José Suárez-Varela, Jordi Paillissé, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[Building a Digital Twin for network optimization using Graph Neural Networks](https://github.com/BNN-UPC/Papers/wiki/TwinNet)**", Computer Networks, November 2022. [[DOI](https://doi.org/10.1016/j.comnet.2022.109329)]
