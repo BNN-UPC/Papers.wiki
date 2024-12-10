@@ -8,4 +8,5 @@ Network modeling is crucial for the design, management, and optimization of mode
 
 ## Resources
 
+The paper can be found at ACM Digital Library: [**\[PAPER\]**](https://dl.acm.org/doi/10.1145/3694811.3697823)
 The repository with the code can be found here: [**\[CODE\]**](https://github.com/BNN-UPC/Wavelet_RouteNet_Fermi)
