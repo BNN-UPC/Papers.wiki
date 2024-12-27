@@ -1,6 +1,6 @@
 # PAPERS 
 
-* Hamid Latif-Martínez, José Suárez-Varela, Albert Cabellos-Aparicio, Pere Barlet-Ros; "**[GAT-AD: Graph Attention Networks for Contextual Anomaly Detection in Network Monitoring](https://doi.org/10.1016/j.cie.2024.110830)**", Computers & Industrial Engineering, 2024. [[DOI](https://doi.org/10.1016/j.cie.2024.110830)]
+* Hamid Latif-Martínez, José Suárez-Varela, Albert Cabellos-Aparicio, Pere Barlet-Ros; "**[GAT-AD: Graph Attention Networks for Contextual Anomaly Detection in Network Monitoring](https://github.com/BNN-UPC/Papers/wiki/GAT_AD)**", Computers & Industrial Engineering, 2024. [[DOI](https://doi.org/10.1016/j.cie.2024.110830)]
 
 * Miquel Ferriol-Galmés, José Suárez-Varela, Jordi Paillissé, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[RouteNet-Fermi: Network Modeling With Graph Neural Networks](https://github.com/BNN-UPC/Papers/wiki/RouteNet_Fermi)**", IEEE/ACM Transactions on Networking, May 2023. [[DOI](https://doi.org/10.1109/TNET.2023.3269983)][[ArXiv](https://arxiv.org/abs/2212.12070)]
 
