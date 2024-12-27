@@ -6,3 +6,4 @@ Network anomaly detection is essential to promptly detect and fix issues in the 
 # Resources
 The source code and the datasets used in this paper are available at the following links:
 ### [**[Code]**](https://github.com/HamidL/GAT-AD)
+### [**[Datasets]**](https://itrust.sutd.edu.sg/itrust-labs_datasets/dataset_info/)
