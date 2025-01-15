@@ -8,4 +8,4 @@ Network simulation is pivotal in network modeling, assisting with tasks ranging 
 
 # Resources
 
-The source code and the datasets used in this paper are available at the following link: [Code]
+The source code and the datasets used in this paper are available at the following link: [[Code]](https://github.com/BNN-UPC/RouteNet-Gauss)
