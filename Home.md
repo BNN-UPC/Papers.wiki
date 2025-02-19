@@ -1,5 +1,9 @@
 # PAPERS 
 
+* Carlos Güemes-Palau and Miquel Ferriol-Galmés and Jordi Paillisse-Vilanova and Albert López-Brescó and Pere Barlet-Ros and Albert Cabellos-Aparicio; **[RouteNet-Gauss: Hardware-Enhanced Network Modeling with Machine Learning](https://github.com/BNN-UPC/RouteNet-Gauss)**, January 2025. [[ArXiv](https://arxiv.org/abs/2501.08848)]
+
+* Carlos Güemes-Palau, Miquel Ferriol-Galmés, Jordi Paillisse-Vilanova, Albert López-Brescó, Pere Barlet-Ros, and Albert Cabellos-Aparicio. 2024. **[Wavelet-Enhanced Graph Neural Networks: Towards Non-Parametric Network Traffic Modeling](https://github.com/BNN-UPC/Wavelet_RouteNet_Fermi)**. In Proceedings of the 3rd GNNet Workshop on Graph Neural Networking Workshop (GNNet '24). Association for Computing Machinery, New York, NY, USA, 14–19. [[DOI](https://doi.org/10.1145/3694811.3697823)]
+
 * Hamid Latif-Martínez, José Suárez-Varela, Albert Cabellos-Aparicio, Pere Barlet-Ros; "**[GAT-AD: Graph Attention Networks for Contextual Anomaly Detection in Network Monitoring](https://github.com/BNN-UPC/Papers/wiki/GAT_AD)**", Computers & Industrial Engineering, 2024. [[DOI](https://doi.org/10.1016/j.cie.2024.110830)]
 
 * Miquel Ferriol-Galmés, José Suárez-Varela, Jordi Paillissé, Bo Wu, Shihan Xiao, Xiangle Cheng, Pere Barlet-Ros and Albert Cabellos-Aparicio; "**[RouteNet-Fermi: Network Modeling With Graph Neural Networks](https://github.com/BNN-UPC/Papers/wiki/RouteNet_Fermi)**", IEEE/ACM Transactions on Networking, May 2023. [[DOI](https://doi.org/10.1109/TNET.2023.3269983)][[ArXiv](https://arxiv.org/abs/2212.12070)]
