@@ -6,7 +6,7 @@ We present TSGFM, a Time Series Graph Foundation Model for zero-shot network mon
 A detailed analysis of TSGFM's learned spatial attention patterns reveals domain-specific connectivity structures. In particular, lower attention weights in network monitoring tasks suggest that dense spatial graphs may be unnecessary, opening opportunities for efficient spatial pruning without sacrificing accuracy. This challenges prevailing assumptions favoring fully connected spatiotemporal GNNs. To foster transparency and reproducibility, we release the complete implementation of TSGFM as open source, as well as the tested datasets.
 
 # Resources
-The source code used in this paper is available at the following link:
+The source code and datasets used in this paper are available at the following links:
 ### [**[Code]**](https://github.com/HamidL/TSGFM)
 ### [**[TELCO dataset]**](https://ieee-dataport.org/documents/telco)
 ### [**[Abilene dataset]**](https://www.cs.utexas.edu/~yzhang/research/AbileneTM/readme.txt)
