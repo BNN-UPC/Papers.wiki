@@ -8,3 +8,8 @@ A detailed analysis of TSGFM's learned spatial attention patterns reveals domain
 # Resources
 The source code used in this paper is available at the following link:
 ### [**[Code]**](https://github.com/HamidL/TSGFM)
+### [**[TELCO dataset]**](https://ieee-dataport.org/documents/telco)
+### [**[Abilene dataset]**](https://www.cs.utexas.edu/~yzhang/research/AbileneTM/readme.txt)
+### [**[Exchange dataset]**](https://github.com/laiguokun/multivariate-time-series-data/blob/master/exchange_rate/exchange_rate.txt.gz)
+### [**[Spain dataset]**](https://www.kaggle.com/datasets/nicholasjhana/energy-consumption-generation-prices-and-weather)
+### [**[ETTh1 dataset]**](https://github.com/zhouhaoyi/ETDataset/blob/main/ETT-small/ETTh1.csv)
