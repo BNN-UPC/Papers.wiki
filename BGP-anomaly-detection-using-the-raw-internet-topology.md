@@ -6,5 +6,5 @@ The Border Gateway Protocol (BGP) is central to the global connectivity of the I
 In this paper we propose detecting BGP anomalies by leveraging the raw BGP topology graph, instead of manually curated features of the BGP messages. We implement a Machine Learning algorithm to process the entire BGP topology and evaluate it with real-world data from 4 well-known incidents. We compare our proposal against two state-of-the-art solutions and a classical method that use BGP features and features of the BGP topology, not the topology itself. Our results show that our solution obtains remarkable performance identifying the incidents. Finally, we test our model with regular data (non-anomalous) to prove that it can be used in a production scenario, with samples processed on the fly and guaranteeing a low false alarm rate.
 
 # Resources
-The source code and datasets used in this paper are available at the following links:
+The source code used in this paper can be accessed in this link:
 ### [**[Code]**](https://github.com/HamidL/BGP)
