@@ -1,5 +1,7 @@
 # PAPERS 
 
+* Hamid Latif-Martínez, Jordi Paillissé, Pere Barlet-Ros, Albert Cabellos-Aparicio, Pere Barlet-Ros. **[BGP anomaly detection using the raw internet topology](https://github.com/BNN-UPC/Papers/wiki/BGP-anomaly-detection-using-the-raw-internet-topology)**, Computer Networks, 2025.
+
 * Hamid Latif-Martínez, Juan Vanerio, Pedro Casas, José Suárez-Varela, Albert Cabellos-Aparicio, Pere Barlet-Ros. **[TSGFM – Graph Neural Networks for Zero-Shot Time Series Forecasting in Network Monitoring](https://github.com/BNN-UPC/Papers/wiki/TSGFM)**, 21st International Conference on Network and Service Management (CNSM), 2025.
 
 * Carlos Güemes-Palau and Miquel Ferriol-Galmés and Jordi Paillisse-Vilanova and Albert López-Brescó and Pere Barlet-Ros and Albert Cabellos-Aparicio; **[RouteNet-Gauss: Hardware-Enhanced Network Modeling with Machine Learning](https://github.com/BNN-UPC/RouteNet-Gauss)**, January 2025. [[ArXiv](https://arxiv.org/abs/2501.08848)]
