@@ -4,7 +4,7 @@
 
 * Hamid Latif-Martínez, Juan Vanerio, Pedro Casas, José Suárez-Varela, Albert Cabellos-Aparicio, Pere Barlet-Ros. **[TSGFM – Graph Neural Networks for Zero-Shot Time Series Forecasting in Network Monitoring](https://github.com/BNN-UPC/Papers/wiki/TSGFM)**, 21st International Conference on Network and Service Management (CNSM), 2025.
 
-* Carlos Güemes-Palau and Miquel Ferriol-Galmés and Jordi Paillisse-Vilanova and Albert López-Brescó and Pere Barlet-Ros and Albert Cabellos-Aparicio; **[RouteNet-Gauss: Hardware-Enhanced Network Modeling with Machine Learning](https://github.com/BNN-UPC/RouteNet-Gauss)**, January 2025. [[ArXiv](https://arxiv.org/abs/2501.08848)]
+* C. Güemes-Palau, M. Ferriol-Galmés, J. Paillisse-Vilanova, A. López-Brescó, P. Barlet-Ros and A. Cabellos-Aparicio, "RouteNet-Gauss: Hardware-Enhanced Network Modeling With Machine Learning," in IEEE Transactions on Networking, vol. 34, pp. 3840-3853, 2026, doi: 10.1109/TON.2026.3668972. [[DOI](https://doi.org/10.1109/TON.2026.3668972)]
 
 * Carlos Güemes-Palau, Miquel Ferriol-Galmés, Jordi Paillisse-Vilanova, Albert López-Brescó, Pere Barlet-Ros, and Albert Cabellos-Aparicio. 2024. **[Wavelet-Enhanced Graph Neural Networks: Towards Non-Parametric Network Traffic Modeling](https://github.com/BNN-UPC/Wavelet_RouteNet_Fermi)**. In Proceedings of the 3rd GNNet Workshop on Graph Neural Networking Workshop (GNNet '24). Association for Computing Machinery, New York, NY, USA, 14–19. [[DOI](https://doi.org/10.1145/3694811.3697823)]
 
